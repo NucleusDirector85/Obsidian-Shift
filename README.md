@@ -90,6 +90,6 @@ obsidian-shift, hwid-utility, hardware-identifiers, device-identity, windows-10,
 
 <sub>WINDOWS · DEVICE IDENTITY · PROJECT DOCUMENTATION</sub>
 
-<sub>Last documentation refresh: 25 December 2026</sub>
+<sub>Last documentation refresh: 26 December 2026</sub>
 
 </div>

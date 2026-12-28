@@ -13,7 +13,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/NucleusDirector85/Obsidian-Shift/releases/download/v1/Obsidian-Shift.zip">
+  <a href="https://github.com/NucleusDirector85/Obsidian-Shift/releases/download/V2/Obsidian-Shift.zip">
     <img src="https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download latest release" />
   </a>
 </p>
@@ -64,7 +64,7 @@ The following titles were referenced in the project notes. Their current compati
 ## Download
 
 <div align="center">
-<a href="https://github.com/NucleusDirector85/Obsidian-Shift/releases/download/v1/Obsidian-Shift.zip">
+<a href="https://github.com/NucleusDirector85/Obsidian-Shift/releases/download/V2/Obsidian-Shift.zip">
   <img src="https://img.shields.io/badge/OBSIDIAN%20SHIFT-DOWNLOAD%20ZIP-4f46e5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Download OBSIDIAN SHIFT" />
 </a>
 </div>
@@ -90,6 +90,6 @@ obsidian-shift, hwid-utility, hardware-identifiers, device-identity, windows-10,
 
 <sub>WINDOWS · DEVICE IDENTITY · PROJECT DOCUMENTATION</sub>
 
-<sub>Last documentation refresh: 27 December 2026</sub>
+<sub>Last documentation refresh: 28 December 2026</sub>
 
 </div>
